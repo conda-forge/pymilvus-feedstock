@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "3.0.3"
+  version: "3.0.4"
   python_check_max: "3.15"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pymilvus/pymilvus-${{ version }}.tar.gz
-  sha256: d439c039861e753841a0809825602cfb4f146d593f4479d83a3402b738e5968f
+  sha256: 72bcfb5abed1bcbf6b7633bf20456435c301726c4060e014f73f84adfd76c203
 
 build:
   number: 0
