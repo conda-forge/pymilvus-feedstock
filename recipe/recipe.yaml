@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "3.0.3"
+  version: "3.0.4"
   python_check_max: "3.15"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pymilvus/pymilvus-${{ version }}.tar.gz
-  sha256: d439c039861e753841a0809825602cfb4f146d593f4479d83a3402b738e5968f
+  sha256: 72bcfb5abed1bcbf6b7633bf20456435c301726c4060e014f73f84adfd76c203
 
 build:
   number: 0
@@ -29,14 +29,15 @@ requirements:
     - vcs_versioning <2
   run:
     - python >=${{ python_min }}
-    # tightest of upstream's floors (python >=3.14) and exclusions (python <3.14)
-    - grpcio >=1.75.1,!=1.68.0,!=1.68.1,!=1.69.0,!=1.70.0,!=1.70.1,!=1.71.0,!=1.72.1,!=1.73.0
+    # tightest of upstream's floors (python >=3.14)
+    - grpcio >=1.75.1
     - orjson >=3.10.15
     - protobuf >=5.27.2
     - python-dotenv >=1.0.1,<2.0.0
     - pandas >=1.2.4
     - cachetools >=5.0.0
     - requests >=2.20.0
+    - dnspython >=2.0.0
 
 tests:
   - package_contents:
@@ -50,6 +51,7 @@ tests:
       python_version:
         - ${{ python_min }}.*
         - ${{ python_check_max }}.*
+        - "*"
 
 about:
   homepage: https://pypi.org/project/pymilvus
