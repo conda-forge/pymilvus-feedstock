@@ -31,7 +31,6 @@ requirements:
     - python >=${{ python_min }}
     # tightest of upstream's floors (python >=3.14)
     - grpcio >=1.75.1
-    - orjson >=3.10.15
     - protobuf >=5.27.2
     - python-dotenv >=1.0.1,<2.0.0
     - pandas >=1.2.4
